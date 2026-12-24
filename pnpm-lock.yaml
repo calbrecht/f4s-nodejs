@@ -36,8 +36,8 @@ importers:
         specifier: ^7.0.0
         version: 7.0.0
       testcafe-browser-tools:
-        specifier: ^2.0.27
-        version: 2.0.27
+        specifier: ^2.1.0
+        version: 2.1.0
       trepan-ni:
         specifier: ^3.4.5
         version: 3.4.5
@@ -2091,12 +2091,12 @@ packages:
     resolution: {integrity: sha512-to/OxuCk5DeVONcjjODT7aeoRq5NIPPlfPc0tNML+wLlnf6u5BcJz97Uukv3pT3jzorkFhUevylkAiBr+ZmV2w==}
     engines: {node: '>=18'}
 
-  tar@8.1.12:
-    resolution: {integrity: sha512-4XjYPYgLAbjmPxcXv/3CNUO3aNJ17yVhYGbGLlI7ZUnT9BU8Jy24Vs1+6IhLzx3DGPdTom1SNkuvvXblX4CH2w==}
+  tar@8.2.0:
+    resolution: {integrity: sha512-vxGfN5kBxjZVoLlDE+kbbPdhK1rwJNuY4mnltxJwXEaaxm4lxL6NfAmPdZtfPfSFnzfx61PRypIhthZrjI+U8g==}
     engines: {node: '>=22'}
 
-  testcafe-browser-tools@2.0.27:
-    resolution: {integrity: sha512-fyIpBvwaP0eLwxKh13iBbwOXq/mqgpnpdOlSMCSqLuJ5I/5im/9PIKcv7Lz4v4g09k+8ih0JWZ5sH+DZ70SwWw==}
+  testcafe-browser-tools@2.1.0:
+    resolution: {integrity: sha512-tH/L62adMHYdc05ZX/5sFEWn4+/lCTjMN77WSkMASQpPkG+gGZyuh65gKf7wUEeeKZ+cGu40TCxdykMnxXI4fw==}
     engines: {node: '>= 0.10'}
 
   text-table@0.2.0:
@@ -4046,7 +4046,7 @@ snapshots:
       nopt: 10.0.1
       proc-log: 7.0.0
       semver: 7.8.6
-      tar: 8.1.12
+      tar: 8.2.0
       tinyglobby: 0.2.17
       undici: 8.14.1
       which: 7.0.0
@@ -4632,9 +4632,9 @@ snapshots:
       minizlib: 3.1.0
       yallist: 5.0.0
 
-  tar@8.1.12: {}
+  tar@8.2.0: {}
 
-  testcafe-browser-tools@2.0.27:
+  testcafe-browser-tools@2.1.0:
     dependencies:
       array-find: 1.0.0
       debug: 4.4.3(supports-color@10.2.2)
