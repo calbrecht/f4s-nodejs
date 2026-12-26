@@ -18,7 +18,7 @@
       }:
       let
         x86_64 = "x86_64-linux";
-        nodejsToolsHash = "sha256-t+R1SnyS6tgV4C9xDGXMayAlOAefwBoNtqFYKpyK8Bo=";
+        nodejsToolsHash = "sha256-G9U8ZTTrA1cb1W0KOBwpz7k+PLfHnN1MFoTALF833Ww=";
       in
       {
         systems = [ x86_64 ];
