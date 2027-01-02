@@ -1396,8 +1396,8 @@ packages:
   js-tokens@4.0.0:
     resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
 
-  js-yaml@3.15.3:
-    resolution: {integrity: sha512-QsPdBRWuIiRWy9ig+QjZEKaDTc89F1q8fvfiT2ZKPEm0iZbIxsL3zeivFQY0qyGNIartbFz2UEm8RGgMU5mVBQ==}
+  js-yaml@3.16.1:
+    resolution: {integrity: sha512-GchxiaprixHMafHAfgVFV6IL6jG4g0WdtCtbXh1RmTrqKuCsvvnbmnHAIxjrcq2n5XM3vpU5RBrFKpR1aZlgCw==}
     hasBin: true
 
   json-buffer@3.0.1:
@@ -1566,8 +1566,8 @@ packages:
   natural-compare@1.4.0:
     resolution: {integrity: sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==}
 
-  netmask@2.1.3:
-    resolution: {integrity: sha512-kyhQjDqtI6i5blau5urEL5I3q0uJlowDrLiRwxv4o2gJ/6lnjsZFBLp+HLf8tWva6vyjEvaaUtcu1Tn3p8Y5fQ==}
+  netmask@2.1.4:
+    resolution: {integrity: sha512-pqeTuAqovSCluehV9nhv2ZERHe81fE/FRhPwY5Q4ont3SkeUWcg3FvUzMJqk9bO4ryFGvCAr+bnsTPGEWxJUAg==}
     engines: {node: '>= 0.4.0'}
 
   node-emoji@1.11.0:
@@ -2469,7 +2469,7 @@ snapshots:
       globals: 12.4.0
       ignore: 4.0.6
       import-fresh: 3.3.1
-      js-yaml: 3.15.3
+      js-yaml: 3.16.1
       lodash: 4.18.1
       minimatch: 3.1.5
       strip-json-comments: 3.1.1
@@ -3370,7 +3370,7 @@ snapshots:
       import-fresh: 3.3.1
       imurmurhash: 0.1.4
       is-glob: 4.0.3
-      js-yaml: 3.15.3
+      js-yaml: 3.16.1
       json-stable-stringify-without-jsonify: 1.0.1
       levn: 0.4.1
       lodash: 4.18.1
@@ -3869,7 +3869,7 @@ snapshots:
 
   js-tokens@4.0.0: {}
 
-  js-yaml@3.15.3:
+  js-yaml@3.16.1:
     dependencies:
       argparse: 1.0.10
       esprima: 4.0.1
@@ -4028,7 +4028,7 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  netmask@2.1.3: {}
+  netmask@2.1.4: {}
 
   node-emoji@1.11.0:
     dependencies:
@@ -4194,7 +4194,7 @@ snapshots:
   pac-resolver@7.0.1:
     dependencies:
       degenerator: 5.0.1
-      netmask: 2.1.3
+      netmask: 2.1.4
 
   parent-module@1.0.1:
     dependencies:
